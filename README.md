@@ -2,7 +2,9 @@
 
 给 Windows 桌面图标自动分组。鼠标移到某个分组上滚动，就能单独翻页，其他分组保持原位。支持错落布局、玻璃质感、白狐插画和山景翻页动效。
 
-**[下载 1.7.0 Beta · Windows x64 便携版](https://github.com/tianchongjun/DeskTidy/releases/download/v1.7.0-beta/DeskTidy-1.7.0-beta-win-x64.zip)**　·　[全部版本与 SHA-256 校验文件](https://github.com/tianchongjun/DeskTidy/releases)　·　[反馈问题](https://github.com/tianchongjun/DeskTidy/issues)
+**[下载 1.7.1 Beta · Windows x64 便携版](https://github.com/tianchongjun/DeskTidy/releases/download/v1.7.1-beta/DeskTidy-1.7.1-beta-win-x64.zip)**　·　[全部版本与 SHA-256 校验文件](https://github.com/tianchongjun/DeskTidy/releases)　·　[反馈问题](https://github.com/tianchongjun/DeskTidy/issues)
+
+**[1.7.1 更新说明](https://github.com/tianchongjun/DeskTidy/releases/tag/v1.7.1-beta)**　改善切换设置时分组框闪烁或消失的问题。升级前，请右键旧版托盘白狐，选择「恢复本次启动前的布局并退出」。等图标恢复后，将新版解压到新文件夹运行，原便携版配置会自动沿用。
 
 ![启动预览，使用 38 个示例图标展示 10 个分组](preview.png)
 
@@ -40,5 +42,5 @@
 在下载目录用 PowerShell 运行以下命令，将结果与同版 `.sha256` 文件比对。
 
 ```powershell
-Get-FileHash .\DeskTidy-1.7.0-beta-win-x64.zip -Algorithm SHA256
+Get-FileHash .\DeskTidy-1.7.1-beta-win-x64.zip -Algorithm SHA256
 ```
